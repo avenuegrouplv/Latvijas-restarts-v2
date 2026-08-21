@@ -19,7 +19,7 @@ export const PROGRAM_DATA = [
     id: "iepirkumu-reforma",
     title: "Iepirkumu reforma",
     description: "Nocērtam korupcijas galvu godīgai un caurspīdīgai valstij.",
-    image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800",
+    image: "/iepirkumu-reforma.webp",
     icon: <Scale className="w-8 h-8 text-latvia-red" />,
     benefit: "Neatkarīga iepirkumu uzraudzība",
     content: {
@@ -36,7 +36,7 @@ export const PROGRAM_DATA = [
     id: "valsts-parvalde",
     title: "Valsts pārvaldes reforma",
     description: "Valsts pārvalde, kas kalpo pilsoņiem - ne otrādi!",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    image: "/valsts-parvaldes-reforma.webp",
     icon: <Users className="w-8 h-8 text-latvia-red" />,
     benefit: "Valsts pārvalde kalpo pilsoņiem – ne otrādi!",
     content: {
@@ -52,7 +52,7 @@ export const PROGRAM_DATA = [
     id: "kapitalsabiedribas",
     title: "Valsts kapitālsabiedrību reforma",
     description: "Neatkarīga un profesionāla kapitālsabiedrību uzraudzība.",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    image: "/valsts-kapitalsabiedribu-reforma.webp",
     icon: <Briefcase className="w-8 h-8 text-latvia-red" />,
     benefit: "Attīstības fonds un lielo projektu sakārtošana",
     content: {
@@ -68,7 +68,7 @@ export const PROGRAM_DATA = [
     id: "nodokli",
     title: "Nodokļu dialogs",
     description: "Godīga saruna ar uzņēmējiem un nodokļu sloga samazināšana izaugsmei.",
-    image: "https://images.unsplash.com/photo-1554224155-1696413565d3?auto=format&fit=crop&q=80&w=800",
+    image: "/nodoklu-dialogs.webp",
     icon: <CircleDollarSign className="w-8 h-8 text-latvia-red" />,
     benefit: "Konsekvence ir konkurences priekšrocība",
     content: {
@@ -85,7 +85,7 @@ export const PROGRAM_DATA = [
     id: "demografija",
     title: "Demogrāfijas atgriešana",
     description: "Mēs gribam bērnus Latvijā – mērķtiecīgs atbalsts ģimenēm kā prioritāte.",
-    image: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80&w=800",
+    image: "/demografijas-stiprinasana.webp",
     icon: <Baby className="w-8 h-8 text-latvia-red" />,
     benefit: "Sudraba ekonomika, reemigrācija un nodokļu taisnīgums",
     content: {
@@ -101,7 +101,7 @@ export const PROGRAM_DATA = [
     id: "investicijas",
     title: "Investoru piesaiste",
     description: "Investīciju fonds un droša biznesa vide jaudīgām investīcijām.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+    image: "/investoru-piesaiste.webp",
     icon: <TrendingUp className="w-8 h-8 text-latvia-red" />,
     benefit: "Fiksētās likmes nodoklis",
     content: {
@@ -118,7 +118,7 @@ export const PROGRAM_DATA = [
     id: "izglitiba",
     title: "Izglītība",
     description: "Izglītotā tauta kā turības avots – kvalitatīva un modernizēta izglītība.",
-    image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800",
+    image: "/izglitiba.webp",
     icon: <FileText className="w-8 h-8 text-latvia-red" />,
     benefit: "Izglītota tauta kā turības avots",
     content: {
@@ -136,7 +136,7 @@ export const PROGRAM_DATA = [
     id: "energetika",
     title: "Enerģētiskā neatkarība",
     description: "Latvija – enerģijas eksportētājvalsts ar sabalansētiem resursiem.",
-    image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80&w=800",
+    image: "/energetiska-neatkariba.webp",
     icon: <Zap className="w-8 h-8 text-latvia-red" />,
     benefit: "Enerģētikas stratēģija",
     content: {
@@ -154,7 +154,7 @@ export const PROGRAM_DATA = [
     id: "veseliba",
     title: "Veselības aprūpes sistēma",
     description: "Pieejama un kvalitatīva veselības aprūpe, kurā cilvēks ir prioritāte.",
-    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    image: "/veselibas-aprupe.webp",
     icon: <Heart className="w-8 h-8 text-latvia-red" />,
     benefit: "Nepieciešami plati pārmaiņu soļi nokavētās reformās",
     content: {
@@ -170,7 +170,7 @@ export const PROGRAM_DATA = [
     id: "aizsardziba",
     title: "Valsts iekšējā un ārējā drošība",
     description: "Drošība kā prioritāte – nosargāta robeža un moderna aizsardzība.",
-    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1000",
+    image: "/valsts-iekseja-un-areja-drosiba.webp",
     icon: <ShieldCheck className="w-8 h-8 text-latvia-red" />,
     benefit: "Aizsardzībai jābūt gudrai",
     content: {
@@ -186,7 +186,7 @@ export const PROGRAM_DATA = [
     id: "imigracija",
     title: "Darbaspēka un migrācijas politika",
     description: "Gudrā imigrācija un remigrācijas atbalsts ekonomikas augšupejai.",
-    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&q=80&w=800",
+    image: "/darbaspeka-un-migracijas-politika.webp",
     icon: <Globe className="w-8 h-8 text-latvia-red" />,
     benefit: "Esam atvērti tiem, kuri ir gatavi dot",
     content: {
@@ -201,7 +201,7 @@ export const PROGRAM_DATA = [
     id: "inovacijas",
     title: "Konkurences stiprināšana",
     description: "Inovāciju uzplaukums un augsta konkurētspēja pasaules tirgos.",
-    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=800",
+    image: "/konkurences-stiprinasana.webp",
     icon: <Lightbulb className="w-8 h-8 text-latvia-red" />,
     benefit: "Inovāciju smilšu kaste.",
     content: {
@@ -241,12 +241,27 @@ export const GOALS: GoalItem[] = [
 
 export const NEWS: NewsItem[] = [
   {
+    id: "par-julija-parpalikumu-kopbudzeta",
+    date: "21.08.2026",
+    title: "Aiva Vīksna: Par jūlija pārpalikumu kopbudžetā",
+    excerpt: "511 miljonu eiro pārpalikums kopbudžetā jūlija beigās ir pozitīvs signāls, tomēr tas nav iemesls pašapmierinātībai. Salīdzinājumam pirms gada šajā pašā periodā budžetā bija gandrīz 420 miljonu eiro deficīts...",
+    image: "/par-julija-parpalikumu-kopbudzeta.webp",
+    imageClass: "object-cover w-full h-full",
+    detailImageClass: "object-contain bg-zinc-50 w-full h-full",
+    content: [
+      "511 miljonu eiro pārpalikums kopbudžetā jūlija beigās ir pozitīvs signāls, tomēr tas nav iemesls pašapmierinātībai. Salīdzinājumam pirms gada šajā pašā periodā budžetā bija gandrīz 420 miljonu eiro deficīts. Tātad kopbudžeta bilance gada laikā uzlabojusies par vairāk nekā 900 miljoniem eiro (avots: Fiskālās disciplīnas padomes dati).",
+      "Tas apliecina, ka finanšu situāciju ir iespējams mainīt, ja tiek atbildīgi pārvaldīti valsts izdevumi un stiprināti ieņēmumi. Taču pārpalikums konkrētā gada mēnesī vēl nenozīmē, ka visas valsts finanšu problēmas ir atrisinātas. Budžeta izpildi ietekmē nodokļu maksājumu un izdevumu sezonalitāte, Eiropas Savienības fondu plūsma un investīciju projektu īstenošanas temps. Patieso rezultātu varēsim vērtēt gada noslēgumā. Tāpēc šie 511 miljoni nav jāuztver kā brīva nauda jauniem solījumiem un nekontrolētai tēriņu palielināšanai. Tie ir jāizmanto atbildīgi valsts finanšu drošības stiprināšanai, parāda pieauguma ierobežošanai un ekonomikas attīstībai.",
+      "Mana pārliecība paliek nemainīga: bez ekonomiskās drošības nav iespējama arī valsts drošība. Mums nepieciešama augoša ekonomika, konkurētspējīgi uzņēmumi un disciplinēta valsts pārvalde. Tikai tā pozitīvs viena perioda rezultāts var kļūt par ilgtspējīgu Latvijas finanšu atveseļošanos.",
+      "Autors: Aiva Vīksna"
+    ]
+  },
+  {
     id: "pilsoniska-sabiedriba-un-valsts-finansejums",
     date: "07.08.2026",
     title: "Jānis Jenzis: Pilsoniskā sabiedrība un valsts finansējums",
     excerpt: "“Vienmēr esmu iestājies par stiprām NVO, sabiedrības līdzdalību lēmumu pieņemšanā, aktīvāku pilsonisko sabiedrību. Visai nodokļu maksātāju naudai jāaiziet atbalstam tām NVO, kas dara svētīgu darbu...”",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/janis%20jenzis3.webp",
-    imageClass: "object-cover object-top",
+    image: "/pilsoniska-sabiedriba-un-valsts-finansejums.webp",
+    imageClass: "object-cover object-top w-full h-full",
     detailImageClass: "object-contain bg-zinc-50 w-full h-full",
     content: [
       "Vienmēr esmu iestājies par stiprām NVO, sabiedrības līdzdalību lēmumu pieņemšanā, aktīvāku pilsonisko sabiedrību. Esmu ieguldījis pats savu laiku bez atlīdzības darbojoties dažādās organizācijās, sarēķināju, ka dzīves laikā tie ir 2 pilni gadi. Uzskatu, ka sabiedrībai ir jādod, jākalpo, nevis jāprasa no tās. Kalpošana atmaksājas un labie darbi tiek uzskaitīti tur augšā un enerģijas veidā atgriežas ar uzviju.",
@@ -262,8 +277,8 @@ export const NEWS: NewsItem[] = [
     date: "16.07.2026",
     title: "Aiva Vīksna: Jāmaina ES kohēzijas politika",
     excerpt: "“Es mainītu ES kohēzijas politiku - no naudas apgūšanas uz izmērāmu ekonomisko atdevi. Katram Eiropas eiro Latvijā jārada lielāka produktivitāte, eksports, privātās investīcijas...”",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Prioritates.webp",
-    imageClass: "object-[center_34%]",
+    image: "/jamaina-es-kohezijas-politika.webp",
+    imageClass: "object-cover w-full h-full",
     detailImageClass: "object-contain bg-zinc-50 w-full h-full",
     content: [
       "Ja man būtu iespēja mainīt vienu lietu ES budžetā vai ES politikā, kas dotu vislielāko ieguvumu Latvijai nākamajos 10 – 20 gados?\n\nĪsā mana atbilde:\n“Es mainītu ES kohēzijas politiku - no naudas apgūšanas uz izmērāmu ekonomisko atdevi. Katram Eiropas eiro Latvijā jārada lielāka produktivitāte, eksports, privātās investīcijas un labi apmaksātas darbavietas.”",
@@ -283,7 +298,9 @@ export const NEWS: NewsItem[] = [
     date: "03.06.2026",
     title: "Mūsu darbi: Budžeta tēriņu noraidīšana",
     excerpt: "⛔️  03.06.2026 Budžeta komisijā noraidījām Siliņas valdības sagatavoto apropriāciju pieprasījumu 52,4 miljonu eiro apmērā. Šādi papildu izdevumi radītu negatīvu ietekmi...",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Noraidita-iecere-par-budzeta-izdevumiem.jpeg",
+    image: "/noraidita-iecere-par-budzeta-izdevumiem.webp",
+    imageClass: "object-cover w-full h-full",
+    detailImageClass: "object-contain bg-zinc-50 w-full h-full",
     content: [
       "⛔️  03.06.2026 Budžeta komisijā noraidījām Siliņas valdības sagatavoto apropriāciju pieprasījumu 52,4 miljonu eiro apmērā. Šādi papildu izdevumi radītu negatīvu ietekmi uz budžetu, un tajos bija iekļautas pozīcijas, kuras neuzskatu par prioritārām nodokļu maksātāju naudas izlietojumā.",
       "➡️ Starp pieprasītajiem tēriņiem bija komandējumi un konsultācijas, mobilo tālruņu un portatīvo datoru nomaiņa, starptautisku konferenču organizēšana, mediju treniņi un personāla atlases pakalpojumi.",
@@ -295,7 +312,9 @@ export const NEWS: NewsItem[] = [
     date: "19.06.2026",
     title: "Samazinātais PVN",
     excerpt: "Latvijas Restorānu biedrības (LRB) pārstāvji 18.jūlijā tikās ar Saeimas Budžeta komisijas vadītāju Aivu Vīksnu, lai pārrunātu kritiski svarīgo samazinātas PVN likmes...",
-    image: "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80&w=1000",
+    image: "/samazinatais-pvn.webp",
+    imageClass: "object-cover w-full h-full",
+    detailImageClass: "object-contain bg-zinc-50 w-full h-full",
     content: [
       "Latvijas Restorānu biedrības (LRB) pārstāvji 18.jūlijā tikās ar Saeimas Budžeta komisijas vadītāju Aivu Vīksnu, lai pārrunātu kritiski svarīgo samazinātās PVN likmes ieviešanu ēdināšanas nozarei. LRB prezidents Jānis Jenzis sarunā akcentēja samazinātās PVN likmes nozīmi nozares situācijas stabilizēšanai. Kā veiksmīgu piemēru viņš minēja Vāciju, kur kopš šā gada 1. janvāra ieviestā 7 % PVN likme ēdināšanai jau devusi pozitīvu pienesumu ekonomikai un palīdzējusi izdzīvot mazajiem un vidējiem ģimenes uzņēmumiem. Vienlaikus būtiskas ir arī sabiedrības intereses – samazināta PVN likme ļautu samazināt ēdināšanas pakalpojumu cenas, kas pašreiz pārtikas cenu ietekmē ir sasniegušas griestus.",
       "Aiva Vīksna apliecināja, ka izprot situācijas nopietnību un sadarbībā ar Finanšu ministriju meklējot iespējamos risinājumus, lai šo jautājumu virzītu tālākai izskatīšanai. Esam gandarīti par uzklausīšanu un konstruktīvo dialogu."

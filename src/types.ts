@@ -59,7 +59,7 @@ export interface NewsItem {
   date: string;
   excerpt: string;
   content?: string[];
-  image: string;
+  image?: string;
   imageClass?: string;
   detailImageClass?: string;
   videoUrl?: string;

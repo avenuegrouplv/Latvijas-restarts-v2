@@ -49,7 +49,7 @@ export const Logo = ({ className = "h-[53px]", isDark = false }: { className?: s
     <div className={`flex items-center gap-3 group ${className}`}>
       <div className="relative h-[85%] aspect-square flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
         <img 
-          src="https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Margrieta2.webp" 
+          src="/margrieta-logo.webp" 
           alt="Latvijas Restarts" 
           width="512"
           height="512"

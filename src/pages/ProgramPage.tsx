@@ -23,12 +23,12 @@ export default function ProgramPage() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto items-stretch">
           {PROGRAM_DATA.map((item) => (
-            <div key={item.id} className="bg-white border-2 border-latvia-red/10 rounded-2xl overflow-hidden shadow-sm hover:border-latvia-red transition-all group flex flex-col h-full relative">
-              <div className="aspect-video overflow-hidden relative bg-zinc-100">
+            <div key={item.id} className="bg-white border-2 border-latvia-red/10 rounded-2xl overflow-hidden shadow-sm hover:border-latvia-red transition-colors group flex flex-col h-full relative">
+              <div className="aspect-video w-full overflow-hidden relative bg-zinc-100">
                 <img 
-                  src={item.image.replace(/w=\d+/, 'w=600')} 
+                  src={item.image} 
                   alt={item.title} 
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" 
+                  className="w-full h-full object-cover" 
                   loading="lazy"
                   referrerPolicy="no-referrer"
                 />

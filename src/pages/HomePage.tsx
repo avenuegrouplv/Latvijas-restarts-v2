@@ -12,7 +12,7 @@ const Hero = () => {
     <section className="relative min-h-[85vh] flex items-center pt-20 overflow-hidden bg-[#f8faf7]">
       <div className="absolute inset-0 z-0 text-white">
         <img 
-          src="https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Fons3.webp" 
+          src="/hero-attels.webp" 
           alt="Latvijas Restarts" 
           width={1920}
           height={1080}
@@ -63,11 +63,11 @@ const AboutSummary = () => (
         <div className="flex justify-center md:justify-start">
           <div className="w-full max-w-[500px] rounded-[3rem] overflow-hidden relative group border-2 border-latvia-red/10 aspect-[16/10] bg-zinc-100 shadow-2xl">
             <img 
-              src="https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Par%20biedr%C4%ABbu2.webp" 
+              src="/par-biedribu.webp" 
               alt="Biedrība - Par mums" 
               width={1600}
               height={1000}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2000ms]" 
+              className="w-full h-full object-cover" 
               loading="lazy"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-latvia-red/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
@@ -173,20 +173,22 @@ const NewsSummary = () => (
           Visi jaunumi <ArrowUpRight className="w-4 h-4" />
         </Link>
       </div>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 text-black">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch text-black">
         {NEWS.map((item) => (
-          <article key={item.id} className="bg-white rounded-2xl overflow-hidden shadow-sm flex flex-col group hover:shadow-xl transition-all max-w-sm mx-auto w-full">
-            <div className="h-40 overflow-hidden relative">
-              <img
-                src={item.image} 
-                alt={item.title}
-                width={800}
-                height={500}
-                className={`w-full h-full object-cover ${item.imageClass || ''}`} 
-                loading="lazy" 
-              />
-            </div>
-            <div className="p-6 flex flex-col flex-grow">
+          <article key={item.id} className="bg-white rounded-2xl shadow-sm flex flex-col group hover:shadow-xl transition-all w-full border border-zinc-100 p-3 h-full">
+            {item.image && (
+              <div className="w-full aspect-[3/2] overflow-hidden rounded-xl bg-zinc-100 flex items-center justify-center">
+                <img
+                  src={item.image} 
+                  alt={item.title}
+                  width={800}
+                  height={533}
+                  className={`w-full h-full rounded-xl ${item.imageClass || 'object-cover'}`} 
+                  loading="lazy" 
+                />
+              </div>
+            )}
+            <div className="p-4 pt-4 flex flex-col flex-grow">
               <span className="text-[10px] font-black text-latvia-red uppercase tracking-wider mb-2">{item.date}</span>
               <h3 className="text-lg font-black mb-3 leading-tight text-zinc-900 line-clamp-2">{item.title}</h3>
               <p className="text-zinc-500 mb-6 text-xs leading-relaxed line-clamp-3">{item.excerpt}</p>

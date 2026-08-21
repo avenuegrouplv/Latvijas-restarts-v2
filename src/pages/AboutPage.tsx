@@ -30,9 +30,9 @@ export default function AboutPage() {
           <div className="order-1 lg:order-2">
             <div className="relative aspect-video lg:aspect-[4/3] rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white ring-1 ring-zinc-100 bg-zinc-200 mb-6">
               <img 
-                src="https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Par%20biedr%C4%ABbu2.webp" 
+                src="/par-biedribu.webp" 
                 alt="Biedrība - Par mums" 
-                className="w-full h-full object-cover hover:scale-[1.025] transition-transform duration-[3000ms]"
+                className="w-full h-full object-cover"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />

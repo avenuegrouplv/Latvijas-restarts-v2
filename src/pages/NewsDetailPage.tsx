@@ -30,7 +30,7 @@ export default function NewsDetailPage({ openRegistration }: { openRegistration?
     <section className="pt-52 pb-24 bg-zinc-50 min-h-screen">
       <div className="max-w-4xl mx-auto px-6">
         <Link to="/aktualitates" className="inline-flex items-center gap-2 text-latvia-red font-bold mb-8 hover:gap-4 transition-all">
-          <ChevronRight className="w-5 h-5 rotate-180" /> Atpakaļ uz aktualitātēm
+          <ChevronRight className="w-5 h-5 rotate-180" /> Atpakaļ pie Aktualitātēm
         </Link>
         <div className="bg-white rounded-[3rem] p-8 md:p-16 shadow-sm">
           <span className="text-sm font-bold text-latvia-red uppercase border-b-2 border-latvia-red pb-1">{newsItem.date}</span>
@@ -38,13 +38,15 @@ export default function NewsDetailPage({ openRegistration }: { openRegistration?
             {newsItem.title}
           </h1>
           
-          <div className="max-w-2xl mx-auto aspect-video rounded-3xl overflow-hidden mb-12 shadow-md bg-zinc-50">
-            <img 
-              src={newsItem.image} 
-              alt={newsItem.title} 
-              className={`w-full h-full ${(newsItem as any).detailImageClass || 'object-cover ' + ((newsItem as any).imageClass || '')}`} 
-            />
-          </div>
+          {newsItem.image && (
+            <div className="max-w-2xl mx-auto aspect-video rounded-3xl overflow-hidden mb-12 shadow-md bg-zinc-50">
+              <img 
+                src={newsItem.image} 
+                alt={newsItem.title} 
+                className={`w-full h-full ${(newsItem as any).detailImageClass || 'object-cover ' + ((newsItem as any).imageClass || '')}`} 
+              />
+            </div>
+          )}
 
           <div className="prose prose-lg max-w-none text-zinc-700 leading-relaxed space-y-6">
             {(newsItem as any).content ? (
