@@ -5,6 +5,7 @@ import {
   Globe, Lightbulb, Target, CheckCircle2, ArrowUpRight 
 } from 'lucide-react';
 import { NavItem, Member, NewsItem, GoalItem } from './types';
+import { MEMBER_IMAGES } from './memberImages';
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Sākums', href: '/' },
@@ -326,7 +327,7 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "andris-kulbergs",
     name: "Andris Kulbergs", 
-    image: "/andris-kulbergs.webp",
+    image: MEMBER_IMAGES["andris-kulbergs"] || "/andris-kulbergs.webp",
     imageClass: "scale-[1.015] origin-top object-[center_14.4%]",
     role: "Valdes priekšsēdētājs",
     facebook: "https://www.facebook.com/andris.kulbergs",
@@ -347,7 +348,7 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "aiva-viksna",
     name: "Aiva Vīksna", 
-    image: "/aiva-viksna.webp",
+    image: MEMBER_IMAGES["aiva-viksna"] || "/aiva-viksna.webp",
     imageClass: "object-top origin-top scale-[1.12] translate-x-[1mm]",
     role: "Priekšsēdētāja vietniece",
     facebook: "https://www.facebook.com/aiva.viksna.7",
@@ -362,7 +363,7 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "baiba-veisa",
     name: "Baiba Veisa", 
-    image: "/baiba-veisa.webp",
+    image: MEMBER_IMAGES["baiba-veisa"] || "/baiba-veisa.webp",
     imageClass: "object-top origin-top scale-[1.06] -translate-x-[0.5mm]",
     role: "Valdes locekle",
     facebook: "https://www.facebook.com/baiba.veisa/",
@@ -378,7 +379,7 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "guntars-vitols",
     name: "Guntars Vītols", 
-    image: "/guntars-vitols.webp",
+    image: MEMBER_IMAGES["guntars-vitols"] || "/guntars-vitols.webp",
     imageClass: "object-top origin-top scale-[1.004] -translate-y-[0.4%]",
     role: "Valdes loceklis",
     facebook: "https://www.facebook.com/guntars.vitols.1",
@@ -394,7 +395,7 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "valters-bolevics",
     name: "Valters Bolevics", 
-    image: "/valters-bolevics.webp",
+    image: MEMBER_IMAGES["valters-bolevics"] || "/valters-bolevics.webp",
     imageClass: "object-top origin-top scale-[1.27] -translate-x-[1.5mm] -translate-y-[0.7mm]",
     role: "Valdes loceklis",
     focus: [
@@ -408,7 +409,7 @@ export const BOARD_MEMBERS: Member[] = [
   {
     id: "aivis-cerins",
     name: "Aivis Ceriņš",
-    image: "/aivis-cerins.webp",
+    image: MEMBER_IMAGES["aivis-cerins"] || "/aivis-cerins.webp",
     imageClass: "object-top origin-top scale-[1.03]",
     role: "Biedrības biedrs",
     facebook: "https://www.facebook.com/aivis.cerins",
@@ -439,7 +440,7 @@ Jaunsardzē un Zemessardzē strauji jāstriprina materiāltehniskā bāze, jāp�
   {
     id: "janis-liepins",
     name: "Jānis Liepiņš",
-    image: "/janis-liepins.webp",
+    image: MEMBER_IMAGES["janis-liepins"] || "/janis-liepins.webp",
     imageClass: "object-top origin-top scale-[1.15] -translate-y-[0.5mm]",
     role: "Biedrības biedrs",
     facebook: "https://www.facebook.com/janis.liepins.969",
@@ -516,7 +517,7 @@ Latvijas pašvaldību un reģionu attīstība balstās uz līdzsvaru starp:
   {
     id: "renars-putnins",
     name: "Renārs Putniņš",
-    image: "/renars-putnins.webp",
+    image: MEMBER_IMAGES["renars-putnins"] || "/renars-putnins.webp",
     imageClass: "object-top origin-top scale-[1.05]",
     role: "Biedrības biedrs",
     facebook: "https://www.facebook.com/renars.putnins",
@@ -551,7 +552,7 @@ Latvijas pašvaldību un reģionu attīstība balstās uz līdzsvaru starp:
   {
     id: "martins-brencis",
     name: "Mārtiņš Brencis",
-    image: "/martins-brencis.webp",
+    image: MEMBER_IMAGES["martins-brencis"] || "/martins-brencis.webp",
     imageClass: "object-top origin-top scale-[1.22] -translate-x-[0.7mm] -translate-y-[0.7mm]",
     role: "Biedrības biedrs",
     focus: [
@@ -576,7 +577,7 @@ Uzskatu, ka izcila augstākā izglītība ir iespējama Latvijā tad, ja centrā
   {
     id: "janis-jenzis",
     name: "Jānis Jenzis",
-    image: "/janis-jenzis.webp",
+    image: MEMBER_IMAGES["janis-jenzis"] || "/janis-jenzis.webp",
     imageClass: "object-top origin-top scale-[1.22] -translate-x-[0.7mm] -translate-y-[0.7mm]",
     role: "Biedrības biedrs",
     focus: [
