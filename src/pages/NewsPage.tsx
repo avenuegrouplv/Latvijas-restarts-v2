@@ -20,7 +20,7 @@ export default function NewsPage() {
         />
 
         <h3 className="text-xl font-black uppercase mb-8 border-l-4 border-latvia-red pl-4">Aktualitātes</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch text-black">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch text-black" style={{ zoom: 0.85 }}>
           {NEWS.map((item) => (
             <article key={item.id} className="bg-white rounded-2xl shadow-sm flex flex-col group hover:shadow-xl transition-all w-full border border-zinc-100 p-3 h-full">
               {item.image && (
@@ -32,6 +32,7 @@ export default function NewsPage() {
                     height={533}
                     className={`w-full h-full rounded-xl ${item.imageClass || 'object-cover'}`} 
                     loading="lazy" 
+                    decoding="async"
                   />
                 </div>
               )}

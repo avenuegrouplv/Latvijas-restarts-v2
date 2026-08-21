@@ -51,7 +51,15 @@ export default function MemberTopicDetailPage() {
              <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-latvia-red/20 shrink-0">
                <div className="w-full h-full bg-transparent flex items-center justify-center text-zinc-400">
                  {member.image ? (
-                   <img src={member.image} alt={member.name} className={`w-full h-full object-cover ${member.imageClass || ''}`} loading="lazy" />
+                   <img 
+                     src={member.image} 
+                     alt={member.name} 
+                     width={128}
+                     height={128}
+                     className={`w-full h-full object-cover ${member.imageClass || ''}`} 
+                     loading="lazy" 
+                     decoding="async"
+                   />
                  ) : (
                    <Users className="w-8 h-8" />
                  )}

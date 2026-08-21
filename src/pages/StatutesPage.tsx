@@ -161,9 +161,13 @@ export default function StatutesPage() {
               <div className="flex items-center gap-6">
                 <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-latvia-red/10 bg-zinc-50">
                   <img 
-                    src="https://pub-b4e9dacb063d49eeb0e49317ea5b4e43.r2.dev/Andris%20Kulbergs.jpg" 
+                    src="/andris-kulbergs.webp" 
                     alt="Andris Kulbergs" 
+                    width={128}
+                    height={128}
                     className="w-full h-full object-cover"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <div className="space-y-1">

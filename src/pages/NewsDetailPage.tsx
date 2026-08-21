@@ -43,7 +43,11 @@ export default function NewsDetailPage({ openRegistration }: { openRegistration?
               <img 
                 src={newsItem.image} 
                 alt={newsItem.title} 
+                width={1200}
+                height={675}
                 className={`w-full h-full ${(newsItem as any).detailImageClass || 'object-cover ' + ((newsItem as any).imageClass || '')}`} 
+                loading="eager"
+                decoding="async"
               />
             </div>
           )}

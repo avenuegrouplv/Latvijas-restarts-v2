@@ -61,7 +61,7 @@ const AboutSummary = () => (
     <div className="max-w-6xl mx-auto px-6">
       <div className="grid md:grid-cols-2 gap-16 items-center">
         <div className="flex justify-center md:justify-start">
-          <div className="w-full max-w-[500px] rounded-[3rem] overflow-hidden relative group border-2 border-latvia-red/10 aspect-[16/10] bg-zinc-100 shadow-2xl">
+          <div className="w-full max-w-[500px] rounded-[3rem] overflow-hidden relative border-2 border-latvia-red/10 aspect-[16/10] bg-zinc-100 shadow-2xl">
             <img 
               src="/par-biedribu.webp" 
               alt="Biedrība - Par mums" 
@@ -69,8 +69,8 @@ const AboutSummary = () => (
               height={1000}
               className="w-full h-full object-cover" 
               loading="lazy"
+              decoding="async"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-latvia-red/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
           </div>
         </div>
         <div className="relative">
@@ -113,6 +113,7 @@ const BoardSummary = () => (
                     height={256}
                     className={`w-full h-full object-cover ${member.imageClass || ''}`} 
                     loading="lazy" 
+                    decoding="async"
                   />
                 ) : (
                   <Users className="w-10 h-10 md:w-12 md:h-12" />
@@ -136,7 +137,7 @@ const ProgramSummary = () => (
         subtitle="Rīcības plāns Latvijas nākotnei"
         centered 
       />
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch" style={{ zoom: 0.9 }}>
         {PROGRAM_DATA.map((item) => (
           <div key={item.id} className="bg-white p-8 md:p-10 rounded-[2.5rem] border border-zinc-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all group">
             <div className="mb-6 scale-125 origin-left">{(item as any).icon}</div>
@@ -173,7 +174,7 @@ const NewsSummary = () => (
           Visi jaunumi <ArrowUpRight className="w-4 h-4" />
         </Link>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch text-black">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch text-black" style={{ zoom: 0.85 }}>
         {NEWS.map((item) => (
           <article key={item.id} className="bg-white rounded-2xl shadow-sm flex flex-col group hover:shadow-xl transition-all w-full border border-zinc-100 p-3 h-full">
             {item.image && (
@@ -185,6 +186,7 @@ const NewsSummary = () => (
                   height={533}
                   className={`w-full h-full rounded-xl ${item.imageClass || 'object-cover'}`} 
                   loading="lazy" 
+                  decoding="async"
                 />
               </div>
             )}

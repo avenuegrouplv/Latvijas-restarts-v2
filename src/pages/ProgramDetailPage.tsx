@@ -34,9 +34,12 @@ export default function ProgramDetailPage() {
           <img 
             src={item.image} 
             alt={item.title} 
+            width={1200}
+            height={514}
             className="w-full h-full object-cover" 
             referrerPolicy="no-referrer"
-            loading="lazy"
+            loading="eager"
+            decoding="async"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-zinc-900/60 to-transparent" />
           <h1 className="absolute bottom-10 left-10 right-10 font-display text-3xl md:text-5xl font-bold text-white leading-tight">

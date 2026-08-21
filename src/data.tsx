@@ -340,15 +340,15 @@ export const BOARD_MEMBERS: Member[] = [
       },
       { id: "f2", title: "Mobilitātes paketes ieviešana", content: "Eiropas Savienības transporta regulējumu pielāgošana Latvijas uzņēmēju konkurētspējas stiprināšanai." },
       { id: "f3", title: "Zaļā kursa izaicinājumi", content: "Līdzsvarota pāreja uz ilgtspējīgu transportu, mazinot slogu uz iedzīvotājiem un biznesu." },
-      { id: "f4", title: "Auto nozares caurspīdīgums", content: "Cīņa pragma pret krāpniecību un ēnu ekonomiku auto tirdzniecības un servisa jomā." },
+      { id: "f4", title: "Auto nozares caurspīdīgums", content: "Cīņa pret krāpniecību un ēnu ekonomiku auto tirdzniecības un servisa jomā." },
       { id: "f5", title: "Nākotnes degvielas stratēģija", content: "Ūdeņraža, bio-degvielas un elektroenerģijas infrastruktūras plānošana reģionālā mērogā." }
     ]
   },
   { 
     id: "aiva-viksna",
     name: "Aiva Vīksna", 
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/photo_6043944804787359160_x.jpg",
-    imageClass: "scale-[1.1] origin-[15%_0%]",
+    image: "/aiva-viksna.webp",
+    imageClass: "object-top origin-top scale-[1.12] translate-x-[1mm]",
     role: "Priekšsēdētāja vietniece",
     facebook: "https://www.facebook.com/aiva.viksna.7",
     focus: [
@@ -362,14 +362,14 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "baiba-veisa",
     name: "Baiba Veisa", 
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/photo_6043944804787359159_y.jpg",
-    imageClass: "scale-[1.7] origin-[56%_0%]",
+    image: "/baiba-veisa.webp",
+    imageClass: "object-top origin-top scale-[1.06] -translate-x-[0.5mm]",
     role: "Valdes locekle",
     facebook: "https://www.facebook.com/baiba.veisa/",
     linkedin: "https://www.linkedin.com/in/baibaveisa/",
     focus: [
       { id: "f1", title: "Demogrāfijas un ģimenes politika", content: "Mērķtiecīga valsts atbalsta sistēma ģimenēm ar bērniem un jauno speciālistu piesaiste." },
-      { id: "f2", title: "Sabiedrības integrācijas jautājumi", content: "Vienotas un saliedēetas sabiedrības vērtību nostiprināšana caur kultūru un izglītību." },
+      { id: "f2", title: "Sabiedrības integrācijas jautājumi", content: "Vienotas un saliedētas sabiedrības vērtību nostiprināšana caur kultūru un izglītību." },
       { id: "f3", title: "Reģionālā attīstība", content: "Līdzsvarota valsts investīciju politika, nodrošinot dzīves kvalitāti arī ārpus Rīgas." },
       { id: "f4", title: "Pilsoniskās sabiedrības stiprināšana", content: "NVO sektora lomas palielināšana lēmumu pieņemšanas procesos un valsts pārvaldē." },
       { id: "f5", title: "Veselības aprūpes pieejamība", content: "Sistēmas efektivizācija un prevencijas programmu nozīmes palielināšana sabiedrībā." }
@@ -378,8 +378,8 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "guntars-vitols",
     name: "Guntars Vītols", 
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/guntars%20vitols.webp",
-    imageClass: "scale-[1.3] origin-top object-[center_0%] -translate-x-[4%]",
+    image: "/guntars-vitols.webp",
+    imageClass: "object-top origin-top scale-[1.004] -translate-y-[0.4%]",
     role: "Valdes loceklis",
     facebook: "https://www.facebook.com/guntars.vitols.1",
     twitter: "https://x.com/guntarsv?s=11&t=Y_-qbzD0uVknm-rkHOPh8A",
@@ -394,8 +394,8 @@ export const BOARD_MEMBERS: Member[] = [
   { 
     id: "valters-bolevics",
     name: "Valters Bolevics", 
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/valters%20bolevics2.webp",
-    imageClass: "scale-[1.3] translate-y-[14%] -translate-x-[3%]",
+    image: "/valters-bolevics.webp",
+    imageClass: "object-top origin-top scale-[1.27] -translate-x-[1.5mm] -translate-y-[0.7mm]",
     role: "Valdes loceklis",
     focus: [
       { id: "f1", title: "Biznesa vides efektivizācija", content: "Birokrātijas mazināšana un valsts pakalpojumu digitalizācija uzņēmēju ērtībai." },
@@ -408,8 +408,8 @@ export const BOARD_MEMBERS: Member[] = [
   {
     id: "aivis-cerins",
     name: "Aivis Ceriņš",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/aivis%20cerins.webp",
-    imageClass: "scale-[1.46] origin-top object-[center_20%]",
+    image: "/aivis-cerins.webp",
+    imageClass: "object-top origin-top scale-[1.03]",
     role: "Biedrības biedrs",
     facebook: "https://www.facebook.com/aivis.cerins",
     focus: [
@@ -439,8 +439,8 @@ Jaunsardzē un Zemessardzē strauji jāstriprina materiāltehniskā bāze, jāp�
   {
     id: "janis-liepins",
     name: "Jānis Liepiņš",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/janis%20liepins2.webp",
-    imageClass: "scale-[1.3] translate-y-[11%]",
+    image: "/janis-liepins.webp",
+    imageClass: "object-top origin-top scale-[1.15] -translate-y-[0.5mm]",
     role: "Biedrības biedrs",
     facebook: "https://www.facebook.com/janis.liepins.969",
     focus: [
@@ -509,72 +509,15 @@ Ilgtermiņā:
 Latvijas pašvaldību un reģionu attīstība balstās uz līdzsvaru starp:
 * ekonomiku,
 * infrastruktūru,
-* cilvēkresursiem.
-
-👉 Jo spēcīgāki būs reģioni, jo stabilāka un ilgtspējīgāka būs visa valsts attīstība.`
-      },
-      {
-        id: "f2",
-        title: "Jaunatnes sports",
-        content: `Jaunatnes sports attīstība
-
-Mērķis: veidot plašu sporta bāzi un veselīgu sabiedrību.
-
-Galvenie virzieni:
-* Pieejamība visiem bērniem
-    * sporta skolas, interešu izglītība
-    * zemas izmaksas vai valsts/pašvaldību atbalsts
-* Agrīna talantu identificēšana
-    * atlases sistēmas, sacensības
-* Kvalitatīvi treneri
-    * izglītība, sertifikācija, profesionālā pilnveide
-* Daudzpusīga attīstība
-    * ne tikai specializācija, bet vispārējā fiziskā sagatavotība
-* Izglītības un sporta balanss
-
-❗️Jaunatnes sports ir pamats visai sistēmai – bez tā nav iespējams attīstīt augstu sasniegumu sportu.`
-      },
-      {
-        id: "f3",
-        title: "Augstu sasniegumu sports",
-        content: `Mērķis: sasniegt starptautiskus rezultātus (Olimpiskās spēles, pasaules čempionāti).
-
-Galvenie elementi:
-* Talantu atlase no jaunatnes sporta
-* Augstas kvalitātes treniņu process
-* Sporta medicīna un zinātne
-    * fizioterapija, uzturs, psiholoģija
-* Finansējums
-    * valsts, sponsori, federācijas
-* Starptautiskā pieredze
-    * treniņnometnes, sacensības
-
-❗️Šis līmenis ir “piramīdas virsotne”, kas balstās uz plašu jaunatnes sporta bāzi.
-
-Reģionālo olimpisko centru attīstība
-
-Reģionālie olimpiskie centri ir infrastruktūras pamats sporta attīstībai.
-
-Piemēri Latvijā:
-* Rīgas “Rimi Olimpiskais centrs” – daudzfunkcionāls komplekss ar baseiniem un sporta zālēm  
-* Liepājas Olimpiskais centrs – viens no modernākajiem daudzfunkcionālajiem kompleksiem Baltijā  
-* Ventspils Olimpiskais centrs – plaša infrastruktūra (stadioni, halles, akvaparks u.c.)  
-
-Funkcijas:
-* Treniņu vieta jauniešiem un elitei
-* Sacensību organizēšana
-* Reģionālā attīstība
-* Sabiedrības veselības veicināšana
-
-👉 Olimpiskie centri Latvijā attīstās kopš 1990. gadiem, lai veicinātu gan masu sportu, gan augstu sasniegumu sportu.`
+* cilvēkiem un to dzīves kvalitāti.`
       }
     ]
   },
   {
     id: "renars-putnins",
     name: "Renārs Putniņš",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/renars%20putnins.webp",
-    imageClass: "scale-[1.1] origin-top object-[center_0%] -translate-y-[2.5%]",
+    image: "/renars-putnins.webp",
+    imageClass: "object-top origin-top scale-[1.05]",
     role: "Biedrības biedrs",
     facebook: "https://www.facebook.com/renars.putnins",
     focus: [
@@ -601,15 +544,15 @@ Funkcijas:
       { 
         id: "f5", 
         title: "MEDICĪNAS DIGITALIZĀCIJA UN E-VESELĪBA", 
-        content: "Digitālajiem risinājumiem jāatvieglo gan pacientu, gan mediķu ikdiena. E-veselībai jābūt drošai, ērtai un efektīvai sistēmai, kas samazina administratīvo slogu, uzlabo informācijas apriti un palīdz nodrošināt kvalitatīvāku veselības aprūpi. Mana pārliecība - Veselības aprūpei jābūt pieejamai tuvāk cilvēka mājām. Latvijas iedzīvotāji ir pelnījuši savlaicīgu, profesionālu un cieņpilnu aprūpi neatkarīgi no tā, kurā Latvijas reģionā viņi dzīvo. Savu pieredzi medicīnā un veselības aprūpes vadībā vēlos izmantot, lai veidotu atbildīgu politiku, kuras pamatā ir zināšanas, praktiski risinājumi un rūpes par cilvēku. 2026. gada Saeimas vēlēšanās esmu gatavs šo pieredzi ieguldīt Latvijas attīstībā." 
+        content: "Digitālajiem risinājumiem jāatvieglo gan pacientu, gan mediķu ikdiena. E-veselībai jābūt drošai, ērtīvai un efektīvai sistēmai, kas samazina administratīvo slogu, uzlabo informācijas apriti un palīdz nodrošināt kvalitatīvāku veselības aprūpi. Mana pārliecība - Veselības aprūpei jābūt pieejamai tuvāk cilvēka mājām. Latvijas iedzīvotāji ir pelnījuši savlaicīgu, profesionālu un cieņpilnu aprūpi neatkarīgi no tā, kurā Latvijas reģionā viņi dzīvo. Savu pieredzi medicīnā un veselības aprūpes vadībā vēlos izmantot, lai veidotu atbildīgu politiku, kuras pamatā ir zināšanas, praktiski risinājumi un rūpes par cilvēku. 2026. gada Saeimas vēlēšanās esmu gatavs šo pieredzi ieguldīt Latvijas attīstībā." 
       }
     ]
   },
   {
     id: "martins-brencis",
     name: "Mārtiņš Brencis",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/martins%20brencis.webp",
-    imageClass: "scale-[1.4] origin-top object-[center_20%]",
+    image: "/martins-brencis.webp",
+    imageClass: "object-top origin-top scale-[1.22] -translate-x-[0.7mm] -translate-y-[0.7mm]",
     role: "Biedrības biedrs",
     focus: [
       {
@@ -633,8 +576,8 @@ Uzskatu, ka izcila augstākā izglītība ir iespējama Latvijā tad, ja centrā
   {
     id: "janis-jenzis",
     name: "Jānis Jenzis",
-    image: "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/janis%20jenzis3.webp",
-    imageClass: "scale-[1.38] translate-y-[14.5%] -translate-x-[2%]",
+    image: "/janis-jenzis.webp",
+    imageClass: "object-top origin-top scale-[1.22] -translate-x-[0.7mm] -translate-y-[0.7mm]",
     role: "Biedrības biedrs",
     focus: [
       {

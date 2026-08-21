@@ -32,8 +32,11 @@ export default function AboutPage() {
               <img 
                 src="/par-biedribu.webp" 
                 alt="Biedrība - Par mums" 
+                width={1200}
+                height={900}
                 className="w-full h-full object-cover"
                 loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             </div>
@@ -55,7 +58,15 @@ export default function AboutPage() {
                 <Link to={`/biedri/${member.id}`} className="block w-24 h-24 md:w-32 md:h-32 bg-transparent rounded-full mb-4 overflow-hidden relative border-2 border-latvia-red/10 group-hover:border-latvia-red transition-all">
                   <div className="absolute inset-0 flex items-center justify-center text-zinc-200">
                     {member.image ? (
-                      <img src={member.image} alt={member.name} className={`w-full h-full object-cover ${member.imageClass || ''}`} loading="lazy" />
+                      <img 
+                        src={member.image} 
+                        alt={member.name} 
+                        width={256}
+                        height={256}
+                        className={`w-full h-full object-cover ${member.imageClass || ''}`} 
+                        loading="lazy" 
+                        decoding="async"
+                      />
                     ) : (
                       <Users className="w-10 h-10 md:w-12 md:h-12" />
                     )}

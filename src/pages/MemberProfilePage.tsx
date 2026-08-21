@@ -27,7 +27,15 @@ export default function MemberProfilePage() {
           <div className="w-14 h-14 md:w-16 md:h-16 bg-transparent rounded-xl overflow-hidden border-2 border-latvia-red/10 shrink-0 shadow-sm">
             <div className="w-full h-full flex items-center justify-center text-zinc-200">
               {member.image ? (
-                <img src={member.image} alt={member.name} className={`w-full h-full object-cover ${member.imageClass || ''}`} loading="lazy" />
+                <img 
+                  src={member.image} 
+                  alt={member.name} 
+                  width={256}
+                  height={256}
+                  className={`w-full h-full object-cover ${member.imageClass || ''}`} 
+                  loading="eager"
+                  decoding="async"
+                />
               ) : (
                 <Users className="w-6 h-6 md:w-8 md:h-8" />
               )}

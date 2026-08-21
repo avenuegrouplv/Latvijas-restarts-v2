@@ -28,8 +28,11 @@ export default function ProgramPage() {
                 <img 
                   src={item.image} 
                   alt={item.title} 
+                  width={800}
+                  height={450}
                   className="w-full h-full object-cover" 
                   loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                 />
               </div>

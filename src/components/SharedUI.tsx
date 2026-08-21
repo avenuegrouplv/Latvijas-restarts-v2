@@ -214,8 +214,9 @@ export const Footer = () => {
             <div className="flex items-center gap-4 text-center md:text-left">
               <p className="w-full">2026 © Biedrība “Latvijas restarts” | Visas tiesības aizsargātas</p>
             </div>
-            <div className="flex flex-wrap justify-center md:justify-end gap-6 md:gap-8">
+            <div className="flex flex-wrap items-center justify-center md:justify-end gap-3 md:gap-4 text-xs md:text-sm">
               <Link to="/privatuma-politika" className="hover:text-white transition-colors">Privātuma politika</Link>
+              <span className="text-zinc-600 select-none">|</span>
               <Link to="/sikdatnu-politika" className="hover:text-white transition-colors">Sīkdatņu politika</Link>
             </div>
           </div>

@@ -101,7 +101,7 @@ export const useSEO = ({ title, description, ogType = 'website', ogImage, noInde
       "@type": "Organization",
       "name": "Biedrība Latvijas restarts",
       "url": window.location.origin,
-      "logo": "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Margrieta2.webp",
+      "logo": `${window.location.origin}/margrieta-logo.webp`,
       "description": "Neatkarīga organizācija modernai, tiesiskai un ekonomiski spēcīgai Latvijai.",
       "address": {
         "@type": "PostalAddress",
@@ -195,7 +195,7 @@ export const useSEO = ({ title, description, ogType = 'website', ogImage, noInde
           "name": "Biedrība Latvijas restarts",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://pub-125a4c281d7c440d9eaaedcb178381f9.r2.dev/Margrieta2.webp"
+            "url": `${window.location.origin}/margrieta-logo.webp`
           }
         },
         "description": description,
