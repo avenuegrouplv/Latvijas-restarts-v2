@@ -44,10 +44,15 @@ export const ModernTitle = ({ title, subtitle, centered = false, dark = false }:
   </div>
 );
 
-export const Logo = ({ className = "h-[53px]", isDark = false }: { className?: string, isDark?: boolean }) => {
+export const Logo = ({ className = "h-14 md:h-16", isDark = false, isScrolled = false }: { className?: string, isDark?: boolean, isScrolled?: boolean }) => {
   return (
-    <div className={`flex items-center gap-3 group ${className}`}>
-      <div className="relative h-[85%] aspect-square flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+    <div className={`flex items-center gap-3.5 group cursor-pointer ${className}`}>
+      <motion.div 
+        animate={isScrolled ? { scale: [1, 1.25, 1.18] } : { scale: 1 }}
+        transition={isScrolled ? { duration: 0.5, ease: "easeOut" } : { duration: 0.3, ease: "easeInOut" }}
+        whileHover={{ scale: 1.15 }}
+        className="relative h-full aspect-square flex items-center justify-center origin-center"
+      >
         <img 
           src="/margrieta-logo.webp" 
           alt="Latvijas Restarts" 
@@ -59,7 +64,7 @@ export const Logo = ({ className = "h-[53px]", isDark = false }: { className?: s
           decoding="async"
           fetchPriority="high"
         />
-      </div>
+      </motion.div>
       <div className="flex flex-col justify-center space-y-0.5">
         <span className={`${isDark ? 'text-white' : 'text-zinc-900'} font-black text-sm md:text-base tracking-tight leading-none uppercase font-display`}>Latvijas</span>
         <span className="text-latvia-red font-black text-sm md:text-base tracking-tight leading-none uppercase font-display">Restarts</span>
@@ -75,15 +80,15 @@ export const Navbar = () => {
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   return (
-    <nav className={`fixed w-full z-[100] transition-all duration-300 ${scrolled ? 'bg-zinc-50 shadow-xl border-b-2 border-latvia-red/20 py-1' : 'bg-transparent py-3'}`}>
-      <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-        <Link to="/" className="flex items-center group">
-          <Logo className={`${scrolled ? 'h-10 md:h-20' : 'h-14 md:h-32'} transition-all duration-300 ${scrolled ? '' : 'drop-shadow-lg'}`} />
+    <nav className={`fixed w-full z-[100] h-20 transition-[background-color,box-shadow,border-color] duration-200 ${scrolled ? 'bg-white/95 backdrop-blur-md shadow-md border-b border-latvia-red/20' : 'bg-transparent'}`}>
+      <div className="max-w-7xl mx-auto px-6 h-full flex justify-between items-center">
+        <Link to="/" className="flex items-center group py-1">
+          <Logo className="h-14 md:h-16" isScrolled={scrolled} />
         </Link>
 
         {/* Desktop Nav */}
