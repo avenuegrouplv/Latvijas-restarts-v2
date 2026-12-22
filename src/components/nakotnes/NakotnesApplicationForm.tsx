@@ -154,10 +154,6 @@ export const NakotnesApplicationForm: React.FC = () => {
               <div className="flex-grow bg-latvia-red" />
             </div>
 
-            <p className="font-display text-base md:text-lg text-zinc-600 leading-relaxed mb-8">
-              Pieteikšanās ir vienkārša un aizņem aptuveni 30 sekundes gan telefonā, gan datorā. Nav nepieciešams lejupielādēt, parakstīt vai augšupielādēt dokumentus.
-            </p>
-
             {/* Concise data minimization & difference note */}
             <div className="border-t border-zinc-200 pt-6 space-y-4 font-display text-sm text-zinc-600">
               <p className="font-bold text-zinc-900">
@@ -185,15 +181,6 @@ export const NakotnesApplicationForm: React.FC = () => {
                   <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </Link>
                 .
-              </p>
-              <p className="text-sm text-zinc-700 leading-relaxed">
-                Jautājumu gadījumā raksti:{' '}
-                <a
-                  href={`mailto:${NAKOTNES_RESTARTS_CONFIG.contactEmail}`}
-                  className="font-bold text-latvia-red hover:underline"
-                >
-                  {NAKOTNES_RESTARTS_CONFIG.contactEmail}
-                </a>
               </p>
             </div>
           </div>

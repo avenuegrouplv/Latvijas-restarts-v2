@@ -133,7 +133,7 @@ export default function NakotnesRestartsPage() {
   };
 
   return (
-    <div className="font-display bg-white text-zinc-900 overflow-x-clip pb-20 md:pb-0">
+    <div className="font-display bg-white text-zinc-900 overflow-x-clip">
       {/* HERO SECTION (#F3F1ED) */}
       <section
         ref={heroRef}
@@ -159,21 +159,21 @@ export default function NakotnesRestartsPage() {
               </p>
             </div>
 
-            {/* Right Elevated Quick-Apply Card (narrower horizontally, taller vertically) */}
-            <div className="lg:col-span-4 flex lg:justify-end">
-              <div className="bg-white rounded-3xl border border-zinc-200/80 shadow-sm px-5 py-5 sm:px-7 sm:py-7 w-full max-w-[290px] sm:max-w-[300px] min-h-[188px] sm:min-h-[245px] flex flex-col justify-between text-center">
+            {/* Desktop Elevated Quick-Apply Card (stays on the right above/overlapping hero on lg+) */}
+            <div className="hidden lg:flex lg:col-span-4 lg:justify-end">
+              <div className="bg-white rounded-3xl border border-zinc-200/80 shadow-sm px-7 py-7 w-full max-w-[300px] min-h-[245px] flex flex-col justify-between text-center">
                 <div>
-                  <p className="font-display text-xs font-bold tracking-[0.14em] text-latvia-red uppercase mb-2 sm:mb-3">
+                  <p className="font-display text-xs font-bold tracking-[0.14em] text-latvia-red uppercase mb-3">
                     PIETEIKŠANĀS
                   </p>
-                  <p className="font-display text-sm sm:text-base md:text-[17px] font-medium text-zinc-800 leading-snug sm:leading-relaxed text-center">
+                  <p className="font-display text-[17px] font-medium text-zinc-800 leading-relaxed text-center">
                     Pievienojies komandai 30 sekundēs — tikai 6 lauki, bez dokumentiem.
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={() => scrollToSection('pieteiksanas')}
-                  className="mt-4 sm:mt-5 w-full min-h-[44px] sm:min-h-[48px] px-5 py-2.5 sm:py-3 rounded-full bg-latvia-red hover:bg-zinc-900 text-white font-display font-bold text-sm tracking-wide uppercase transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-latvia-red"
+                  className="mt-5 w-full min-h-[48px] px-5 py-3 rounded-full bg-latvia-red hover:bg-zinc-900 text-white font-display font-bold text-sm tracking-wide uppercase transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-latvia-red"
                 >
                   <span>PIETEIKTIES</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -230,9 +230,32 @@ export default function NakotnesRestartsPage() {
             </div>
           </div>
 
-          {/* Subtle bottom fade into clean white section */}
-          <div className="h-2 md:h-3 bg-gradient-to-b from-transparent to-white" />
+          {/* Subtle bottom fade into clean white section (desktop) */}
+          <div className="hidden lg:block h-3 bg-gradient-to-b from-transparent to-white" />
         </div>
+
+        {/* Mobile Quick-Apply Card (placed below hero image on mobile/tablet only) */}
+        <div className="lg:hidden relative z-20 px-6 pt-3 pb-4 flex justify-center">
+          <div className="bg-white rounded-3xl border border-zinc-200/80 shadow-sm px-5 py-5 w-full max-w-[290px] sm:max-w-[300px] min-h-[188px] flex flex-col justify-between text-center">
+            <div>
+              <p className="font-display text-xs font-bold tracking-[0.14em] text-latvia-red uppercase mb-2">
+                PIETEIKŠANĀS
+              </p>
+              <p className="font-display text-sm sm:text-base font-medium text-zinc-800 leading-snug text-center">
+                Pievienojies komandai 30 sekundēs — tikai 6 lauki, bez dokumentiem.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => scrollToSection('pieteiksanas')}
+              className="mt-4 w-full min-h-[44px] px-5 py-2.5 rounded-full bg-latvia-red hover:bg-zinc-900 text-white font-display font-bold text-sm tracking-wide uppercase transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-latvia-red"
+            >
+              <span>PIETEIKTIES</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+        <div className="lg:hidden h-2 bg-gradient-to-b from-transparent to-white" />
       </section>
 
       {/* STICKY HORIZONTAL ANCHOR NAVIGATION */}
@@ -240,8 +263,8 @@ export default function NakotnesRestartsPage() {
         aria-label="Nākotnes restarts sadaļas"
         className="sticky top-20 z-40 bg-white/95 backdrop-blur-md border-b border-zinc-200/90"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="flex items-center justify-start md:justify-center gap-1 sm:gap-2 overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6">
+          <div className="flex flex-wrap md:flex-nowrap items-center justify-center gap-1.5 sm:gap-2 py-2">
             {YOUTH_NAV_TABS.map((tab) => {
               const isActive = activeTab === tab.id;
               return (
@@ -250,7 +273,7 @@ export default function NakotnesRestartsPage() {
                   type="button"
                   onClick={() => scrollToSection(tab.id)}
                   aria-current={isActive ? 'location' : undefined}
-                  className={`relative px-3.5 sm:px-4 py-2 min-h-[40px] rounded-full font-display text-xs sm:text-sm font-bold whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-latvia-red ${
+                  className={`relative px-2.5 sm:px-3.5 md:px-4 py-1.5 md:py-2 min-h-[34px] md:min-h-[40px] rounded-full font-display text-[11px] sm:text-xs md:text-sm font-bold whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-latvia-red ${
                     isActive
                       ? 'bg-latvia-red text-white'
                       : 'text-zinc-700 hover:text-latvia-red hover:bg-zinc-100'
@@ -668,7 +691,7 @@ export default function NakotnesRestartsPage() {
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 80, opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-zinc-200 px-4 py-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]"
+            className="sticky bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-zinc-200 px-4 py-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]"
           >
             <div className="flex items-center justify-between gap-3 max-w-md mx-auto">
               <NakotnesMobileSocialIcons />
