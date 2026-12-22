@@ -136,7 +136,7 @@ export const NakotnesApplicationForm: React.FC = () => {
   return (
     <section
       id="pieteiksanas"
-      className="py-12 md:py-16 bg-white border-t border-zinc-200/70 scroll-mt-[132px]"
+      className="py-12 md:py-16 bg-white border-t border-zinc-200/70 scroll-mt-[176px] md:scroll-mt-[132px]"
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">

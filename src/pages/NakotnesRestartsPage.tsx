@@ -60,30 +60,32 @@ export default function NakotnesRestartsPage() {
   const [heroImageError, setHeroImageError] = useState<boolean>(false);
   const [leaderImageError, setLeaderImageError] = useState<boolean>(false);
 
-  // Track active anchor section via IntersectionObserver
+  // Track active anchor section reliably on both mobile and desktop regardless of section height
   useEffect(() => {
-    const sections = YOUTH_NAV_TABS.map((t) => document.getElementById(t.id)).filter(
-      (el): el is HTMLElement => Boolean(el)
-    );
-    if (sections.length === 0) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]?.target?.id) {
-          setActiveTab(visible[0].target.id);
+    const updateActiveTab = () => {
+      const navEl = document.getElementById('nakotnes-anchor-nav');
+      const stickyOffset = (navEl ? navEl.getBoundingClientRect().bottom : 168) + 32;
+      let currentId = YOUTH_NAV_TABS[0].id;
+      for (const tab of YOUTH_NAV_TABS) {
+        const el = document.getElementById(tab.id);
+        if (!el) continue;
+        if (el.getBoundingClientRect().top <= stickyOffset) {
+          currentId = tab.id;
         }
-      },
-      {
-        rootMargin: '-150px 0px -50% 0px',
-        threshold: [0.1, 0.25, 0.5],
       }
-    );
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 80) {
+        currentId = YOUTH_NAV_TABS[YOUTH_NAV_TABS.length - 1].id;
+      }
+      setActiveTab(currentId);
+    };
 
-    sections.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
+    updateActiveTab();
+    window.addEventListener('scroll', updateActiveTab, { passive: true });
+    window.addEventListener('resize', updateActiveTab, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', updateActiveTab);
+      window.removeEventListener('resize', updateActiveTab);
+    };
   }, []);
 
   // Hide mobile sticky bottom bar when #pieteiksanas form is visible (zero overlap)
@@ -269,6 +271,7 @@ export default function NakotnesRestartsPage() {
 
       {/* STICKY HORIZONTAL ANCHOR NAVIGATION */}
       <nav
+        id="nakotnes-anchor-nav"
         aria-label="Nākotnes restarts sadaļas"
         className="sticky top-20 z-40 bg-white/95 backdrop-blur-md border-b border-zinc-200/90"
       >
@@ -299,7 +302,7 @@ export default function NakotnesRestartsPage() {
       {/* SECTION 1: KAS MĒS ESAM */}
       <section
         id="kas-mes-esam"
-        className="py-12 md:py-16 bg-white scroll-mt-[132px]"
+        className="py-12 md:py-16 bg-white scroll-mt-[176px] md:scroll-mt-[132px]"
       >
         <div className="max-w-7xl mx-auto px-6">
           {/* Mission & Values */}
@@ -440,7 +443,7 @@ export default function NakotnesRestartsPage() {
       {/* SECTION 2: KO DARĀM */}
       <section
         id="ko-daram"
-        className="py-12 md:py-16 bg-[#F3F1ED]/55 border-t border-zinc-200/70 scroll-mt-[132px]"
+        className="py-12 md:py-16 bg-[#F3F1ED]/55 border-t border-zinc-200/70 scroll-mt-[176px] md:scroll-mt-[132px]"
       >
         <div className="max-w-7xl mx-auto px-6">
           <div className="max-w-3xl mb-8 md:mb-10">
@@ -583,7 +586,7 @@ export default function NakotnesRestartsPage() {
       {/* SECTION 3: KUR TIEKAMIES */}
       <section
         id="kur-tiekamies"
-        className="py-12 md:py-16 bg-white border-t border-zinc-200/70 scroll-mt-[132px]"
+        className="py-12 md:py-16 bg-white border-t border-zinc-200/70 scroll-mt-[176px] md:scroll-mt-[132px]"
       >
         <div className="max-w-7xl mx-auto px-6">
           <div className="max-w-3xl mb-8 md:mb-10">

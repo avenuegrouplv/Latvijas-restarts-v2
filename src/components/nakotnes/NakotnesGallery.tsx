@@ -61,7 +61,7 @@ export const NakotnesGallery: React.FC = () => {
   return (
     <section
       id="galerija"
-      className="py-12 md:py-16 bg-[#F3F1ED]/55 border-t border-zinc-200/70 scroll-mt-[132px]"
+      className="py-12 md:py-16 bg-[#F3F1ED]/55 border-t border-zinc-200/70 scroll-mt-[176px] md:scroll-mt-[132px]"
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
