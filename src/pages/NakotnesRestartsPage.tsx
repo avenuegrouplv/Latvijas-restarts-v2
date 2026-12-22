@@ -55,6 +55,7 @@ export default function NakotnesRestartsPage() {
 
   const [activeTab, setActiveTab] = useState<string>('kas-mes-esam');
   const [formInView, setFormInView] = useState<boolean>(false);
+  const [hasScrolled, setHasScrolled] = useState<boolean>(false);
   const [selectedNews, setSelectedNews] = useState<YouthNewsItem | null>(null);
   const [heroImageError, setHeroImageError] = useState<boolean>(false);
   const [leaderImageError, setLeaderImageError] = useState<boolean>(false);
@@ -97,6 +98,14 @@ export default function NakotnesRestartsPage() {
     );
     observer.observe(formSection);
     return () => observer.disconnect();
+  }, []);
+
+  // Show mobile sticky bottom dock only after the user starts scrolling
+  useEffect(() => {
+    const handleScroll = () => setHasScrolled(window.scrollY > 100);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   // Close article modal on Escape
@@ -683,9 +692,9 @@ export default function NakotnesRestartsPage() {
       {/* SECTION 6: SOCIĀLO TĪKLU JOSLA */}
       <NakotnesSocialBar />
 
-      {/* Mobile Sticky Bottom Dock (auto-hides when #pieteiksanas form is visible) */}
+      {/* Mobile Sticky Bottom Dock (appears after scrolling starts, hides on #pieteiksanas, parks above Footer) */}
       <AnimatePresence>
-        {!formInView && (
+        {hasScrolled && !formInView && (
           <motion.div
             initial={{ y: 80, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
