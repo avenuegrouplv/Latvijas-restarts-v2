@@ -20,6 +20,7 @@ const MemberTopicDetailPage = lazy(() => import('./pages/MemberTopicDetailPage')
 const NewsPage = lazy(() => import('./pages/NewsPage'));
 const NewsDetailPage = lazy(() => import('./pages/NewsDetailPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
+const NakotnesRestartsPage = lazy(() => import('./pages/NakotnesRestartsPage'));
 
 const PageLoader = () => (
   <div className="min-h-screen flex items-center justify-center bg-white">
@@ -55,6 +56,7 @@ export default function App() {
             <Route path="/aktualitates" element={<NewsPage />} />
             <Route path="/aktualitates/:id" element={<NewsDetailPage openRegistration={openRegistration} />} />
             <Route path="/kontakti" element={<ContactPage />} />
+            <Route path="/nakotnes-restarts" element={<NakotnesRestartsPage />} />
           </Routes>
         </Suspense>
         <CookieBanner />

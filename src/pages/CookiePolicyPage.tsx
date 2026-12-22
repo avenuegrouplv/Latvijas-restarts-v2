@@ -233,7 +233,7 @@ export default function CookiePolicyPage() {
               <div className="bg-latvia-red/5 p-8 rounded-[2rem] border border-latvia-red/10">
                 <p className="font-bold text-zinc-900 mb-2">Jautājumu gadījumā:</p>
                 <p>
-                  Ja Jums ir jautājumi par mūsu sīkdatņu politiku, lūdzu, sazinieties ar mums, rakstot uz: <a href="mailto:info@latvijasrestarts.lv" className="text-latvia-red font-black hover:underline">info@latvijasrestarts.lv</a>
+                  Ja Jums ir jautājumi par mūsu sīkdatņu politiku, lūdzu, sazinieties ar mums, rakstot uz: <a href="mailto:latvijasrestarts@gmail.com" className="text-latvia-red font-black hover:underline">latvijasrestarts@gmail.com</a>
                 </p>
               </div>
             </div>

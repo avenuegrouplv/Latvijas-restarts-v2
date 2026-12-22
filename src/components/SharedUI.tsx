@@ -77,6 +77,8 @@ export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
+  const isNakotnesPage =
+    location.pathname === '/nakotnes-restarts' || location.pathname === '/nakotnes-restarts/';
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -87,22 +89,31 @@ export const Navbar = () => {
   return (
     <nav className={`fixed w-full z-[100] h-20 transition-[background-color,box-shadow,border-color] duration-200 ${scrolled ? 'bg-white/95 backdrop-blur-md shadow-md border-b border-latvia-red/20' : 'bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-6 h-full flex justify-between items-center">
-        <Link to="/" className="flex items-center group py-1">
+        <Link to="/" className="flex items-center group py-1 shrink-0">
           <Logo className="h-14 md:h-16" isScrolled={scrolled} />
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className={`hidden md:flex items-center ${isNakotnesPage ? 'md:gap-3 lg:gap-5 xl:gap-7' : 'gap-8'}`}>
           {NAV_ITEMS.map((item) => (
-            <NavLink 
-              key={item.label} 
-              to={item.href} 
-              className={({ isActive }) => `font-display text-sm font-bold uppercase transition-colors hover:text-latvia-red ${isActive ? 'text-latvia-red' : (scrolled ? 'text-zinc-900' : 'text-zinc-700 drop-shadow-sm')}`}
-            >
-              {item.label}
-            </NavLink>
+            <React.Fragment key={item.label}>
+              <NavLink
+                to={item.href}
+                className={({ isActive }) => `font-display ${isNakotnesPage ? 'text-xs lg:text-sm' : 'text-sm'} font-bold uppercase whitespace-nowrap transition-colors hover:text-latvia-red ${isActive ? 'text-latvia-red' : (scrolled ? 'text-zinc-900' : 'text-zinc-700 drop-shadow-sm')}`}
+              >
+                {item.label}
+              </NavLink>
+              {isNakotnesPage && item.href === '/aktualitates' && (
+                <NavLink
+                  to="/nakotnes-restarts"
+                  className="font-display text-xs lg:text-sm font-bold uppercase whitespace-nowrap text-white bg-black border-[3px] border-[#DC2626] rounded-full px-3.5 lg:px-4 py-1.5 hover:bg-zinc-900 transition-colors"
+                >
+                  Nākotnes restarts
+                </NavLink>
+              )}
+            </React.Fragment>
           ))}
-          <Link to="/kontakti" className="bg-latvia-red text-white border-2 border-latvia-red px-6 py-2 rounded-full font-bold text-sm hover:bg-zinc-900 hover:border-zinc-900 transition-all font-display uppercase">
+          <Link to="/kontakti" className={`bg-latvia-red text-white border-2 border-latvia-red ${isNakotnesPage ? 'px-4 lg:px-6 text-xs lg:text-sm' : 'px-6 text-sm'} py-2 rounded-full font-bold whitespace-nowrap hover:bg-zinc-900 hover:border-zinc-900 transition-all font-display uppercase`}>
             Sazināties
           </Link>
         </div>
@@ -128,16 +139,26 @@ export const Navbar = () => {
             className="absolute top-full left-0 w-full bg-white shadow-xl py-8 px-6 md:hidden flex flex-col gap-6"
           >
             {NAV_ITEMS.map((item) => (
-              <Link 
-                key={item.label} 
-                to={item.href} 
-                onClick={() => setIsOpen(false)}
-                className={`text-lg font-bold uppercase ${location.pathname === item.href ? 'text-latvia-red' : 'text-zinc-900'}`}
-              >
-                {item.label}
-              </Link>
+              <React.Fragment key={item.label}>
+                <Link
+                  to={item.href}
+                  onClick={() => setIsOpen(false)}
+                  className={`text-lg font-bold uppercase ${location.pathname === item.href ? 'text-latvia-red' : 'text-zinc-900'}`}
+                >
+                  {item.label}
+                </Link>
+                {isNakotnesPage && item.href === '/aktualitates' && (
+                  <Link
+                    to="/nakotnes-restarts"
+                    onClick={() => setIsOpen(false)}
+                    className="w-fit text-base font-bold uppercase text-white bg-black border-[3px] border-[#DC2626] rounded-full px-5 py-2 font-display"
+                  >
+                    Nākotnes restarts
+                  </Link>
+                )}
+              </React.Fragment>
             ))}
-            <Link to="/kontakti" className="bg-latvia-red text-white w-full py-4 rounded-full font-bold text-center border-2 border-latvia-red">
+            <Link to="/kontakti" onClick={() => setIsOpen(false)} className="bg-latvia-red text-white w-full py-4 rounded-full font-bold text-center border-2 border-latvia-red">
               Sazināties
             </Link>
           </motion.div>
@@ -207,7 +228,7 @@ export const Footer = () => {
                 <li className="text-white mb-2 font-bold select-none">Biedrība "Latvijas Restarts"</li>
                 <li>Reģ. Nr. 40008317099</li>
                 <li>Rīga, Ogļu iela 12A, LV-1048</li>
-                <li>info@latvijasrestarts.lv</li>
+                <li>latvijasrestarts@gmail.com</li>
                 <li>+371 6700 0000</li>
                 <li className="pt-2 font-bold text-white/90">Bankas rekvizīti:</li>
                 <li>AS "Swedbank"</li>
@@ -223,6 +244,15 @@ export const Footer = () => {
               <Link to="/privatuma-politika" className="hover:text-white transition-colors">Privātuma politika</Link>
               <span className="text-zinc-600 select-none">|</span>
               <Link to="/sikdatnu-politika" className="hover:text-white transition-colors">Sīkdatņu politika</Link>
+              <span className="text-zinc-600 select-none">|</span>
+              <a
+                href="https://sageonmedia.eu"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-400 hover:text-white transition-colors whitespace-nowrap"
+              >
+                Izstrādātājs: <span className="font-bold text-latvia-red hover:text-white transition-colors">Sageon Media</span>
+              </a>
             </div>
           </div>
         </div>
@@ -348,7 +378,7 @@ export const CookiesModal = ({ isOpen, onClose }: { isOpen: boolean; onClose: ()
                   <p className="text-xs">Ja Jūs bloķēsiet sīkdatnes, dažas mūsu tīmekļa vietnes funkcijas var nebūt pieejamas vai darboties nepilnīgi.</p>
                   <p className="mt-4 text-zinc-600 text-xs italic">
                     Ja Jums ir jautājumi par mūsu sīkdatņu politiku, lūdzu, sazinieties ar mums, rakstot uz: <br className="sm:hidden" />
-                    <a href="mailto:info@latvijasrestarts.lv" className="text-latvia-red font-black not-italic hover:underline ml-1">info@latvijasrestarts.lv</a>
+                    <a href="mailto:latvijasrestarts@gmail.com" className="text-latvia-red font-black not-italic hover:underline ml-1">latvijasrestarts@gmail.com</a>
                   </p>
                 </div>
               </div>

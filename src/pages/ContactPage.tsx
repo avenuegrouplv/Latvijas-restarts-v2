@@ -68,7 +68,7 @@ export default function ContactPage() {
               </div>
               <div className="flex flex-col">
                 <span className="font-display text-[10px] font-bold uppercase text-zinc-400 mb-0.5">E-pasts</span>
-                <a href="mailto:info@latvijasrestarts.lv" className="font-display text-base font-bold text-zinc-900 hover:text-latvia-red transition-colors w-fit">info@latvijasrestarts.lv</a>
+                <a href="mailto:latvijasrestarts@gmail.com" className="font-display text-base font-bold text-zinc-900 hover:text-latvia-red transition-colors w-fit">latvijasrestarts@gmail.com</a>
               </div>
               <div className="flex flex-col">
                 <span className="font-display text-[10px] font-bold uppercase text-zinc-400 mb-0.5">Bankas rekvizīti</span>

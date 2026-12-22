@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
                 <p className="mb-1">Reģistrācijas numurs: 40008317099</p>
                 <p className="font-bold mt-4 mb-1">Kontakti:</p>
                 <p className="mb-1">Juridiskā adrese: Rīga, Ogļu iela 12A, LV-1048</p>
-                <p className="mb-1">E-pasts: <a href="mailto:info@latvijasrestarts.lv" className="text-latvia-red hover:underline">info@latvijasrestarts.lv</a></p>
+                <p className="mb-1">E-pasts: <a href="mailto:latvijasrestarts@gmail.com" className="text-latvia-red hover:underline">latvijasrestarts@gmail.com</a></p>
                 <p className="mb-1">Tālrunis: +371 6700 0000</p>
               </div>
             </div>

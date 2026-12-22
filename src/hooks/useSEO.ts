@@ -112,7 +112,7 @@ export const useSEO = ({ title, description, ogType = 'website', ogImage, noInde
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "email": "info@latvijasrestarts.lv",
+        "email": "latvijasrestarts@gmail.com",
         "contactType": "Klientu atbalsts"
       }
     };
